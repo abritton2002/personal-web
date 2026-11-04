@@ -173,16 +173,15 @@
 
     <section id="now">
         <h2>/now</h2>
-        <p>I am a forward deployed engineer at Driveline Baseball, building practical software, data pipelines, and internal systems close to the people who use them.</p>
-        <p>Right now I am focused on LLM-assisted workflows, agentic coding, and side projects that turn effort into compounding tools and assets. Outside of Driveline, I co-founded <a href="https://altrwork.com/">altr</a>, an AI consulting firm in Tampa, where I build the MCP servers and agents behind our client work, a lot of it for commercial real estate. For the fuller personal context, read <a href="about.html">a little bit more about who I am</a>.</p>
+        <p>I am a forward deployed engineer at Driveline Baseball. I build and support the biomechanics platform and the AI tools our staff use with it.</p>
+        <p>I also co-founded <a href="https://altrwork.com/">altr</a>, an AI consulting firm in Tampa, where I build the MCP servers and agents behind our client work. For the fuller personal context, read <a href="about.html">a little bit more about who I am</a>.</p>
         <h3>"Ventures and side hustles" <span class="ventures-sub">— entrepreneurial spirit expressed through trial and error</span></h3>
         <ul class="ventures-list">
             <li><a href="https://altrwork.com/">altr</a> — AI consulting firm in Tampa, co-founded. We help teams use AI in the work they already do, then build what's worth building. <a href="https://altrwork.com/case-studies.html">work</a> · <a href="https://altrwork.com/learn.html">blog</a> · <a href="https://www.linkedin.com/company/altrwork/" target="_blank" rel="noopener">linkedin</a> <em>(Active)</em></li>
             <li><a href="https://flybebrief.com/" target="_blank" rel="noopener">BeBrief</a> — Pilot briefing app for general aviation. Pursuing FAA approval. <em>(Active)</em></li>
             <li><a href="https://uncreated.shop/" target="_blank" rel="noopener">UNCREATED LLC</a> — Custom streetwear brand, co-founded. <em>(Active)</em></li>
             <li><a href="https://loopfireai.com/#results" target="_blank" rel="noopener">Loopfire AI</a> — LLM contracting. LangChain RAG pipelines, Claude and OpenAI API workflows. <em>(Contract, 2025)</em></li>
-            <li>Barbering — Cutting hair in my free free time as a hands-on local side hustle. <em>(Active)</em></li>
-            <li>CerebriTech — Health-tech for real-time concussion detection. Co-founder &amp; CEO. Top 5 Entrepreneur Under 25, OBJ. <em>(2021–2023)</em></li>
+            <li>Barbering — Cutting hair in my free time as a hands-on local side hustle. <em>(Active)</em></li>
         </ul>
     </section>
 
@@ -198,7 +197,10 @@
                 <li><a href="https://altrwork.com/impact-real-estate-property-intelligence.html">CRE Harness</a> — Property address to a branded broker opinion of value, built on four Florida counties of public record. Built at altr. <span class="tech">[TypeScript, MCP, Cloudflare Workers, D1]</span></li>
                 <li><a href="https://altrwork.com/impact-manhattan-office-condo-registry.html">Manhattan Condo Registry</a> — Every Manhattan office condo and its deed history, packaged as a Claude Desktop extension. Built at altr. <span class="tech">[Python, MCP]</span></li>
                 <li><a href="https://altrwork.com/impact-spark-labs-mcp.html">spARK Labs MCP</a> — One remote MCP server connecting Claude to four operations tools for an incubator in St. Pete. Built at altr. <span class="tech">[MCP, Cloudflare Workers, Microsoft Graph]</span></li>
+                <li><a href="#" data-project="23">altr Platform</a> — One login across our chat, docs, and CRM, all usable by AI agents through MCP. <span class="tech">[TypeScript, Cloudflare Workers, D1]</span></li>
+                <li><a href="#" data-project="24">altr Agents</a> — A voice agent for inbound calls, one that drafts proposals and contracts, and one that turns chat requests into pull requests. <span class="tech">[Claude API, ElevenLabs]</span></li>
                 <li><a href="#" data-project="5">DL SQL MCP</a> — MCP server for natural language queries over Driveline's biomechanics databases via Claude. <span class="tech">[Python, MCP, MySQL]</span></li>
+                <li><a href="#" data-project="21">Agent Data Fixes</a> — An AI agent proposes fixes to bad motion capture data at Driveline. A person approves each one in Slack before it runs. <span class="tech">[Python, FastAPI, Slack]</span></li>
             </ul>
         </div>
 
@@ -207,7 +209,7 @@
             <ul class="project-list">
                 <li><a href="#" data-project="1">Elbow Torque EMG Prediction</a> — Two-stage XGBoost pipeline predicting elbow varus torque in pitchers. R&#178;=0.764. <span class="tech">[Python, XGBoost, MySQL]</span></li>
                 <li><a href="#" data-project="9">Ball Detection</a> — YOLOv8 tracking system for baseballs in high-speed pitching video. mAP50=0.813. <span class="tech">[Python, YOLOv8]</span></li>
-                <li><a href="#" data-project="3">3D Pose Estimation</a> — Open-source motion capture pipeline for pitchers and hitters. Replaced Theia3D with multi-camera OpenCV and MediaPipe triangulation. <span class="tech">[Python, OpenCV, MediaPipe]</span></li>
+                <li><a href="#" data-project="3">Argus</a> — Markerless motion capture from a few cameras, tested against Theia. <span class="tech">[Python, OpenCV]</span></li>
             </ul>
         </div>
 
@@ -226,7 +228,9 @@
         <div class="project-group">
             <span class="project-group-label">Data &amp; Tools</span>
             <ul class="project-list">
-                <li><a href="#" data-project="2">EMG Processing Pipeline</a> — 96+ metrics per event from Delsys Trigno sensors with Slack QC notifications. <span class="tech">[Python, SciPy]</span></li>
+                <li><a href="#" data-project="2">EMG Processing Pipeline</a> — 96+ metrics per throw from Delsys Trigno sensors. <span class="tech">[Python, SciPy]</span></li>
+                <li><a href="#" data-project="25">Theia Version Tracking</a> — Software version stamped onto 156,000 processed trials so analysts can compare data across versions. <span class="tech">[Python, MariaDB]</span></li>
+                <li><a href="#" data-project="26">Foot Plant Fix Tool</a> — Lab staff correct pitching foot plant errors themselves in Biomech Viewer. <span class="tech">[Python, JavaScript]</span></li>
                 <li><a href="#" data-project="4">Bat Path Visuals</a> — 3D swing visualization and PDF report generation for athlete assessments. <span class="tech">[Python, Matplotlib]</span></li>
             </ul>
         </div>
@@ -265,7 +269,7 @@
             <li><a href="content/articles/skills-in-agentic-coding.html">What Are Skills in Agentic Coding?</a> <span class="writing-meta">— 2026 · The Learning SpAIce</span></li>
             <li><a href="content/articles/agent-architecture.html">Good Agent Architecture Is Where the Work Actually Is</a> <span class="writing-meta">— May 2026 · The Learning SpAIce</span></li>
         </ul>
-        <p class="writing-papers">Papers: Neuromuscular Efficiency &amp; Elbow Varus Torque (under review, 2025) · <a href="https://biomedgrid.com/pdf/AJBSR.MS.ID.003442.pdf" target="_blank" rel="noopener">Four-Bar Linkage FEA (AJBSR, 2025)</a></p>
+        <p class="writing-papers">Paper: <a href="https://biomedgrid.com/pdf/AJBSR.MS.ID.003442.pdf" target="_blank" rel="noopener">Four-Bar Linkage FEA (AJBSR, 2025)</a></p>
     </section>
 
     <hr>
@@ -282,7 +286,7 @@
 
     <hr>
 
-    <footer>Last updated September 2026 · <a href="content/alexbrittonresume.pdf" download>resume</a></footer>
+    <footer>Last updated November 2026 · <a href="content/alexbrittonresume.pdf" download>resume</a></footer>
 
 </div>
 

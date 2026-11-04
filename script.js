@@ -20,9 +20,9 @@ const projectsData = {
     2: {
         title: "EMG Processing Pipeline",
         tag: "Signal Processing",
-        description: "A comprehensive electromyography signal processing system for sports biomechanics research at Driveline Baseball. Processes EMG data from Delsys Trigno sensors, calculating 96+ metrics per event including time/frequency domain analysis, wavelet decomposition, and coactivation indices. Features an interactive GUI for manual event labeling, automated batch processing, database integration, and Slack notifications for quality control.",
+        description: "A comprehensive electromyography signal processing system for sports biomechanics research at Driveline Baseball. Processes EMG data from Delsys Trigno sensors, calculating 96+ metrics per event including time/frequency domain analysis, wavelet decomposition, and coactivation indices. Features an interactive GUI for manual event labeling, automated batch processing, and database integration.",
         image: "content/emgpipeline.png",
-        tech: ["Python", "SciPy", "PyWavelets", "MySQL", "Matplotlib", "Slack SDK"],
+        tech: ["Python", "SciPy", "PyWavelets", "MySQL", "Matplotlib"],
         liveLink: "#",
         codeLink: "#",
         video: null,
@@ -30,11 +30,11 @@ const projectsData = {
         additionalImages: null
     },
     3: {
-        title: "3D Pose Estimation System",
+        title: "Argus",
         tag: "Computer Vision",
-        description: "A multi-camera 3D human pose estimation system migrated from Theia3D to an open-source OpenCV-based architecture. Features camera intrinsic/extrinsic calibration using checkerboard patterns, 2D pose detection via MediaPipe with 33 body landmarks, multi-view triangulation using Direct Linear Transform (DLT), and C3D file generation for downstream analysis. Developed in collaboration with Brent Hokeness.",
+        description: "Markerless motion capture from a few cameras. The question is how few cameras, and what frame rate, still give joint data good enough to act on. Every result is checked against Theia, the system we use in production.\n\nCamera calibration, 2D pose detection on each view, triangulation into 3D, and C3D export so the output runs through the same downstream processing.",
         image: "content/annotation.jpeg",
-        tech: ["Python", "OpenCV", "MediaPipe", "NumPy", "ezc3d", "YAML"],
+        tech: ["Python", "OpenCV", "NumPy", "ezc3d"],
         liveLink: "#",
         codeLink: "#",
         video: "content/multi_view_overlay/multi_view_overlay.mp4",
@@ -245,6 +245,67 @@ const projectsData = {
         video: null,
         socialLinks: null,
         additionalImages: ["content/altr-logo.png"]
+    },
+    21: {
+        title: "Agent Data Fixes",
+        tag: "AI Agents",
+        description: "Bad motion capture data used to mean a request to an engineer: a trial tagged to the wrong athlete, a missed event, a bat length entered wrong.\n\nNow an AI review agent investigates the problem and proposes the fix. Nothing runs until a person approves it in Slack. Once approved, the API applies the change to the production database, reruns the processing steps that depend on it, and regenerates the athlete's report a few minutes later.\n\nThe API has its own token, separate from everything else, and contract tests against both a mock and a live backend.",
+        image: null,
+        tech: ["Python", "FastAPI", "MariaDB", "Slack"],
+        liveLink: "#",
+        codeLink: "#",
+        video: null,
+        socialLinks: null,
+        additionalImages: null
+    },
+    23: {
+        title: "altr Platform",
+        tag: "altr",
+        description: "Our internal platform at altr: team chat, docs, and a CRM behind one login.\n\nEach app has its own MCP server, so our AI agents and our own Claude sessions use the same tools we do. Encrypted backups run every night. Everything runs on Cloudflare.",
+        image: null,
+        tech: ["TypeScript", "Cloudflare Workers", "D1", "R2", "OAuth 2.1", "MCP"],
+        liveLink: "https://altrwork.com/",
+        liveLinkLabel: "altrwork.com",
+        codeLink: "#",
+        video: null,
+        socialLinks: null,
+        additionalImages: null
+    },
+    24: {
+        title: "altr Agents",
+        tag: "altr",
+        description: "The agents that run parts of altr. Each one is defined in code and shipped through one deploy pipeline.\n\nA voice agent answers inbound calls and files a brief to our CRM and team chat. A drafting agent prepares proposals and contracts. An engineering agent takes a request from our chat, writes the change, and opens a pull request that merges only when I approve it.",
+        image: null,
+        tech: ["Claude API", "ElevenLabs", "Cloudflare Workers", "GitHub", "MCP"],
+        liveLink: "#",
+        codeLink: "#",
+        video: null,
+        socialLinks: null,
+        additionalImages: null
+    },
+    25: {
+        title: "Theia Version Tracking",
+        tag: "Data",
+        description: "Driveline processes motion capture with Theia, and Theia's output changes between software versions. Nothing recorded which version produced which trial.\n\nI stamped the version onto 156,000 processed trials and wrote up how the versions differ, so analysts can write queries that compare data across versions correctly.",
+        image: null,
+        tech: ["Python", "MariaDB", "SQL"],
+        liveLink: "#",
+        codeLink: "#",
+        video: null,
+        socialLinks: null,
+        additionalImages: null
+    },
+    26: {
+        title: "Foot Plant Fix Tool",
+        tag: "Tools",
+        description: "When the pipeline picked the wrong foot plant frame on a pitch, the metrics tied to it were off, and fixing it meant asking an engineer.\n\nI added a fix tool to Biomech Viewer so lab staff mark the right frame themselves.",
+        image: null,
+        tech: ["Python", "JavaScript", "Three.js"],
+        liveLink: "#",
+        codeLink: "#",
+        video: null,
+        socialLinks: null,
+        additionalImages: null
     }
 };
 
@@ -330,8 +391,8 @@ function openModal(projectId) {
     if (project.video && !hasExtraImages) {
         carousel.style.display = 'none';
     } else {
-        carousel.style.display = '';
-        const images = [project.image];
+        carousel.style.display = project.image ? '' : 'none';
+        const images = project.image ? [project.image] : [];
         if (project.additionalImages) {
             images.push(...project.additionalImages);
         }
@@ -383,7 +444,7 @@ function openModal(projectId) {
     // Video
     if (project.video) {
         modalVideoSection.style.display = 'block';
-        modalDemoVideo.setAttribute('poster', project.image);
+        if (project.image) modalDemoVideo.setAttribute('poster', project.image); else modalDemoVideo.removeAttribute('poster');
         const videoSource = modalDemoVideo.querySelector('source');
         videoSource.src = project.video;
         videoSource.type = 'video/mp4';
