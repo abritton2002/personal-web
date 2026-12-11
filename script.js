@@ -306,54 +306,6 @@ const projectsData = {
         video: null,
         socialLinks: null,
         additionalImages: null
-    },
-    27: {
-        title: "Driveline Claude Code",
-        tag: "AI / Developer Tools",
-        description: "Internal Claude Code setup packaged for Driveline staff: curated skills, internal MCP servers, and clean upgrade migrations so everyone runs the same working toolchain without fighting local config.",
-        image: null,
-        tech: ["Claude Code", "MCP", "Skills", "PowerShell"],
-        liveLink: "#",
-        codeLink: "#",
-        video: null,
-        socialLinks: null,
-        additionalImages: null
-    },
-    28: {
-        title: "Driveline Ops API & Voice Agent",
-        tag: "AI Agents",
-        description: "An internal operations API and front-desk phone agent for verified order and appointment lookups. Any scheduling or state-changing action is approval-gated with strict daily guardrails.",
-        image: null,
-        tech: ["Python", "FastAPI", "Acuity", "Voice AI"],
-        liveLink: "#",
-        codeLink: "#",
-        video: null,
-        socialLinks: null,
-        additionalImages: null
-    },
-    29: {
-        title: "Multi-Site MoCap Calibration & Sync",
-        tag: "Data & Tools",
-        description: "Automated camera health and calibration tooling across Driveline's WA, AZ, and FL motion capture labs: idle Edgertronic camera clock sync and automated hitting calibration grading from the exact cameras Theia processes.",
-        image: null,
-        tech: ["Python", "Edgertronic", "Theia", "MoCap"],
-        liveLink: "#",
-        codeLink: "#",
-        video: null,
-        socialLinks: null,
-        additionalImages: null
-    },
-    30: {
-        title: "Driveline Beacon",
-        tag: "Hardware & Firmware",
-        description: "Standalone hardware beacon firmware with Clang sanitizer checks, automated tests, and bench documentation for facility hardware integration.",
-        image: null,
-        tech: ["C/C++", "Firmware", "Clang Sanitizers", "Hardware"],
-        liveLink: "#",
-        codeLink: "#",
-        video: null,
-        socialLinks: null,
-        additionalImages: null
     }
 };
 

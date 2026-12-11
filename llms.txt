@@ -34,9 +34,9 @@ Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-
 - [Tax Deed Closings](https://altrwork.com/impact-tax-deed-closings.html): AI title review across Florida counties
 - [All altr case studies](https://altrwork.com/case-studies.html)
 
-## Driveline & Other projects
+## Other projects
 
-- DL SQL MCP, Agent Data Fixes, Driveline Claude Code distribution, Ops API & voice agent, multi-site MoCap calibration/sync, and Driveline Beacon firmware
+- DL SQL MCP: MCP server for natural language queries over Driveline biomechanics databases
 - Elbow torque EMG prediction, YOLOv8 ball detection, multi-camera 3D pose estimation (Driveline)
 - [Sweepr](https://github.com/abritton2002/sweepr): keeps repo docs in sync with code
 - [BeBrief](https://flybebrief.com/): preflight briefing app for general aviation pilots
