@@ -27,12 +27,16 @@ Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-
 - [KerfProof](https://kerfproof.com/): deterministic DXF and SVG cleaner & dual-parser R12 verifier for laser, plasma, waterjet and CNC, with a remote MCP server at https://kerfproof.com/mcp
 - [CRE Harness](https://altrwork.com/impact-real-estate-property-intelligence.html): property address to a branded broker opinion of value from Florida public record
 - [Manhattan office condo registry](https://altrwork.com/impact-manhattan-office-condo-registry.html): Claude Desktop extension over Manhattan office condo ownership records
-- [spARK Labs remote MCP server](https://altrwork.com/impact-spark-labs-mcp.html): four operations tools connected to Claude through one endpoint
+- [spARK Labs remote MCP server](https://altrwork.com/impact-spark-labs.html): four operations tools connected to Claude through one endpoint
+- [SEAL](https://altrwork.com/impact-seal-private-ai.html): private AI workspace on Amazon Bedrock for sensitive client workflows
+- [Cinq](https://altrwork.com/impact-cinq.html): Git platform where AI agents check each other's code before merge
+- [AI Security Reviews](https://altrwork.com/impact-security-review-our-own-agents.html): red-teaming and hardening agent deployments
+- [Tax Deed Closings](https://altrwork.com/impact-tax-deed-closings.html): AI title review across Florida counties
 - [All altr case studies](https://altrwork.com/case-studies.html)
 
-## Other projects
+## Driveline & Other projects
 
-- DL SQL MCP: MCP server for natural language queries over Driveline biomechanics databases
+- DL SQL MCP, Agent Data Fixes, Driveline Claude Code distribution, Ops API & voice agent, multi-site MoCap calibration/sync, and Driveline Beacon firmware
 - Elbow torque EMG prediction, YOLOv8 ball detection, multi-camera 3D pose estimation (Driveline)
 - [Sweepr](https://github.com/abritton2002/sweepr): keeps repo docs in sync with code
 - [BeBrief](https://flybebrief.com/): preflight briefing app for general aviation pilots
