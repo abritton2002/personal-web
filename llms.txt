@@ -1,14 +1,13 @@
 # Alex Britton
 
 > Personal site of Alex Britton, an engineer. Co-founder of altr (altrwork.com), a
-> Tampa-based AI consulting and enablement firm working with teams nationwide, and
-> forward deployed engineer at Driveline Baseball. Builds MCP servers, AI agents,
-> workflow automation and data pipelines, with most of the altr work in commercial
-> real estate.
+> Tampa-based AI consulting, security, workshops and deployment firm working with
+> teams nationwide, and forward deployed engineer at Driveline Baseball. Builds MCP
+> servers, AI agents, workflow automation, data pipelines, and KerfProof (kerfproof.com).
 
-altr (lowercase, altrwork.com) is not ALTR, the data security company at altr.com.
-Alex co-founded altr with Jarred Robidoux and leads its engineering. Mechanical
-engineering degree, Embry-Riddle.
+altr (lowercase, altrwork.com) is not ALTR (the data security company at altr.com)
+and not Altwork (the workstation company at altwork.com). Alex co-founded altr with
+Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-Riddle.
 
 ## Profiles (same person)
 
@@ -25,6 +24,7 @@ engineering degree, Embry-Riddle.
 
 ## Built at altr
 
+- [KerfProof](https://kerfproof.com/): deterministic DXF and SVG cleaner & dual-parser R12 verifier for laser, plasma, waterjet and CNC, with a remote MCP server at https://kerfproof.com/mcp
 - [CRE Harness](https://altrwork.com/impact-real-estate-property-intelligence.html): property address to a branded broker opinion of value from Florida public record
 - [Manhattan office condo registry](https://altrwork.com/impact-manhattan-office-condo-registry.html): Claude Desktop extension over Manhattan office condo ownership records
 - [spARK Labs remote MCP server](https://altrwork.com/impact-spark-labs-mcp.html): four operations tools connected to Claude through one endpoint
@@ -36,6 +36,7 @@ engineering degree, Embry-Riddle.
 - Elbow torque EMG prediction, YOLOv8 ball detection, multi-camera 3D pose estimation (Driveline)
 - [Sweepr](https://github.com/abritton2002/sweepr): keeps repo docs in sync with code
 - [BeBrief](https://flybebrief.com/): preflight briefing app for general aviation pilots
+- [Slice of Heaven Vintage Cakes](https://sliceofheavenvintagecakes.com/): Tampa vintage heart & custom cake bakery site with live quote estimator
 
 ## Writing
 

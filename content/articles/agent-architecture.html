@@ -4,9 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Good Agent Architecture Is Where the Work Actually Is | Alex Britton</title>
+
+    <!-- Google tag (gtag.js), loaded after page load so it doesn't delay first paint -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      if (!/(^|\.)alexbbritton\.com$/.test(location.hostname)) window['ga-disable-G-R8CKWD8E4X'] = true;
+      var abGa = {};
+      try {
+        if (/[?&]internal=1(?:&|$)/.test(location.search)) localStorage.setItem('ab_internal', '1');
+        if (localStorage.getItem('ab_internal') === '1') abGa.traffic_type = 'internal';
+      } catch (e) {}
+      gtag('config', 'G-R8CKWD8E4X', abGa);
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-R8CKWD8E4X';
+        document.head.appendChild(s);
+      });
+    </script>
     <meta name="description" content="A breakdown of how I designed the agent scaffold behind clivic, and why the scaffolding matters more than the model choice.">
     <meta name="author" content="Alex Britton">
     <link rel="canonical" href="https://alexbbritton.com/content/articles/agent-architecture.html">
+    <link rel="alternate" type="text/plain" href="https://alexbbritton.com/llms.txt" title="llms.txt">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Alex Britton">
     <meta property="og:url" content="https://alexbbritton.com/content/articles/agent-architecture.html">

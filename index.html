@@ -5,8 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alex Britton | Forward Deployed Engineer, Co-founder of altr</title>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R8CKWD8E4X"></script>
+    <!-- Google tag (gtag.js), loaded after page load so it doesn't delay first paint -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      if (!/(^|\.)alexbbritton\.com$/.test(location.hostname)) window['ga-disable-G-R8CKWD8E4X'] = true;
+      var abGa = {};
+      try {
+        if (/[?&]internal=1(?:&|$)/.test(location.search)) localStorage.setItem('ab_internal', '1');
+        if (localStorage.getItem('ab_internal') === '1') abGa.traffic_type = 'internal';
+      } catch (e) {}
+      gtag('config', 'G-R8CKWD8E4X', abGa);
+      window.addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-R8CKWD8E4X';
+        document.head.appendChild(s);
+      });
+    </script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -15,7 +32,7 @@
     </script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Alex Britton is a forward deployed engineer at Driveline Baseball and co-founder of altr, a Tampa AI consulting and enablement firm. MCP servers, AI agents, workflow automation and data engineering, much of it for commercial real estate.">
+    <meta name="description" content="Alex Britton: forward deployed engineer at Driveline Baseball and co-founder of altr in Tampa. Building MCP servers, AI agents, workflows, and KerfProof.">
     <meta name="keywords" content="Alex Britton, altr, altrwork, forward deployed engineer, MCP servers, AI agents, Claude, workflow automation, commercial real estate, Driveline Baseball, biomechanics">
     <meta name="author" content="Alex Britton">
 
@@ -37,6 +54,7 @@
     <meta name="twitter:description" content="Forward deployed engineer at Driveline Baseball and co-founder of altr in Tampa. MCP servers, AI agents, workflow automation and data pipelines.">
     <meta name="twitter:creator" content="@alexbbritton22">
     <meta name="twitter:image" content="https://alexbbritton.com/content/ab-logo.png">
+    <meta name="twitter:image:alt" content="Alex Britton monogram">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://alexbbritton.com/">
@@ -61,17 +79,29 @@
           "url": "https://alexbbritton.com/",
           "image": "https://alexbbritton.com/content/headshot.png",
           "email": "mailto:abritton2002@gmail.com",
-          "jobTitle": ["Co-founder", "Forward Deployed Engineer"],
+          "jobTitle": [
+            "Co-founder",
+            "Forward Deployed Engineer"
+          ],
           "description": "Engineer. Co-founder of altr (altrwork.com), a Tampa-based AI consulting and enablement firm, and forward deployed engineer at Driveline Baseball. Builds MCP servers, AI agents, workflow automation and data pipelines, with a focus on commercial real estate.",
           "worksFor": [
-            { "@id": "https://altrwork.com/#business" },
-            { "@type": "Organization", "name": "Driveline Baseball", "url": "https://www.drivelinebaseball.com/" }
+            {
+              "@id": "https://altrwork.com/#business"
+            },
+            {
+              "@type": "Organization",
+              "name": "Driveline Baseball",
+              "url": "https://www.drivelinebaseball.com/"
+            }
           ],
           "hasOccupation": [
             {
               "@type": "Occupation",
               "name": "Co-founder and engineer, altr",
-              "occupationLocation": { "@type": "City", "name": "Tampa, Florida" },
+              "occupationLocation": {
+                "@type": "City",
+                "name": "Tampa, Florida"
+              },
               "skills": "MCP servers, AI agents, Claude, workflow automation, data engineering, Cloudflare Workers"
             },
             {
@@ -80,7 +110,11 @@
               "skills": "biomechanics data pipelines, computer vision, machine learning, internal tools"
             }
           ],
-          "alumniOf": { "@type": "CollegeOrUniversity", "name": "Embry-Riddle Aeronautical University", "url": "https://erau.edu/" },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Embry-Riddle Aeronautical University",
+            "url": "https://erau.edu/"
+          },
           "knowsAbout": [
             "Model Context Protocol (MCP)",
             "MCP servers",
@@ -97,7 +131,8 @@
             "Florida property appraiser data",
             "computer vision",
             "machine learning",
-            "sports biomechanics"
+            "sports biomechanics",
+            "DXF R12 CAD verification"
           ],
           "sameAs": [
             "https://altrwork.com/about.html#alex-britton",
@@ -114,10 +149,16 @@
           "url": "https://altrwork.com/",
           "logo": "https://altrwork.com/altr-brand-assets/assets/logo-no-background.png",
           "description": "AI consulting and enablement firm based in Tampa, Florida, working with teams nationwide. Focus on commercial real estate: Claude enablement, MCP servers, AI agents and workflow automation.",
-          "disambiguatingDescription": "altr (altrwork.com) is an AI consulting and enablement firm based in Tampa, Florida. It is not ALTR, the data security company at altr.com.",
+          "disambiguatingDescription": "altr (altrwork.com) is an AI consulting, security, workshops and deployment firm based in Tampa, Florida. It is not ALTR (the data security company at altr.com) and not Altwork (the workstation company at altwork.com).",
           "founder": [
-            { "@id": "https://alexbbritton.com/#person" },
-            { "@type": "Person", "@id": "https://altrwork.com/about.html#jarred-robidoux", "name": "Jarred Robidoux" }
+            {
+              "@id": "https://alexbbritton.com/#person"
+            },
+            {
+              "@type": "Person",
+              "@id": "https://altrwork.com/about.html#jarred-robidoux",
+              "name": "Jarred Robidoux"
+            }
           ],
           "sameAs": [
             "https://www.linkedin.com/company/altrwork/",
@@ -129,16 +170,22 @@
           "@id": "https://alexbbritton.com/#website",
           "url": "https://alexbbritton.com/",
           "name": "Alex Britton",
-          "publisher": { "@id": "https://alexbbritton.com/#person" }
+          "publisher": {
+            "@id": "https://alexbbritton.com/#person"
+          }
         },
         {
           "@type": "ProfilePage",
           "@id": "https://alexbbritton.com/#profilepage",
           "url": "https://alexbbritton.com/",
           "name": "Alex Britton | Forward Deployed Engineer, Co-founder of altr",
-          "isPartOf": { "@id": "https://alexbbritton.com/#website" },
-          "mainEntity": { "@id": "https://alexbbritton.com/#person" },
-          "dateModified": "2026-09-29"
+          "isPartOf": {
+            "@id": "https://alexbbritton.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://alexbbritton.com/#person"
+          },
+          "dateModified": "2026-12-10"
         }
       ]
     }
@@ -178,6 +225,7 @@
         <h3>"Ventures and side hustles" <span class="ventures-sub">— entrepreneurial spirit expressed through trial and error</span></h3>
         <ul class="ventures-list">
             <li><a href="https://altrwork.com/">altr</a> — AI consulting firm in Tampa, co-founded. We help teams use AI in the work they already do, then build what's worth building. <a href="https://altrwork.com/case-studies.html">work</a> · <a href="https://altrwork.com/learn.html">blog</a> · <a href="https://www.linkedin.com/company/altrwork/" target="_blank" rel="noopener">linkedin</a> <em>(Active)</em></li>
+            <li><a href="https://kerfproof.com/" target="_blank" rel="noopener">KerfProof</a> — Deterministic DXF/SVG cleaner and dual-parser R12 verifier for laser, plasma, waterjet and CNC, with a remote MCP server. <a href="https://kerfproof.com/docs/api" target="_blank" rel="noopener">API &amp; MCP</a> <em>(Active)</em></li>
             <li><a href="https://flybebrief.com/" target="_blank" rel="noopener">BeBrief</a> — Pilot briefing app for general aviation. Pursuing FAA approval. <em>(Active)</em></li>
             <li><a href="https://uncreated.shop/" target="_blank" rel="noopener">UNCREATED LLC</a> — Custom streetwear brand, co-founded. <em>(Active)</em></li>
             <li><a href="https://loopfireai.com/#results" target="_blank" rel="noopener">Loopfire AI</a> — LLM contracting. LangChain RAG pipelines, Claude and OpenAI API workflows. <em>(Contract, 2025)</em></li>
@@ -194,6 +242,7 @@
             <span class="project-group-label">AI Agents &amp; MCP</span>
             <ul class="project-list">
                 <li><a href="#" data-project="20">altr</a> — AI consulting firm I co-founded in Tampa. Site, brand, and the client systems behind it. <span class="tech">[MCP, Cloudflare Workers, Claude]</span></li>
+                <li><a href="https://kerfproof.com/" target="_blank" rel="noopener">KerfProof</a> — Deterministic DXF and SVG geometry cleaner and dual-parser R12 verifier with a remote MCP server for AI agents. <span class="tech">[Python, Cloudflare Workers, Durable Objects, MCP]</span></li>
                 <li><a href="https://altrwork.com/impact-real-estate-property-intelligence.html">CRE Harness</a> — Property address to a branded broker opinion of value, built on four Florida counties of public record. Built at altr. <span class="tech">[TypeScript, MCP, Cloudflare Workers, D1]</span></li>
                 <li><a href="https://altrwork.com/impact-manhattan-office-condo-registry.html">Manhattan Condo Registry</a> — Every Manhattan office condo and its deed history, packaged as a Claude Desktop extension. Built at altr. <span class="tech">[Python, MCP]</span></li>
                 <li><a href="https://altrwork.com/impact-spark-labs-mcp.html">spARK Labs MCP</a> — One remote MCP server connecting Claude to four operations tools for an incubator in St. Pete. Built at altr. <span class="tech">[MCP, Cloudflare Workers, Microsoft Graph]</span></li>
