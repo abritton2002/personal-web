@@ -1,38 +1,27 @@
 # alexbbritton.com
 
-Personal homepage for Alex Britton — minimal old-web aesthetic, plain HTML/CSS/JS, no frameworks.
+Alex Britton's personal site. Plain HTML and CSS, no framework, no build step, no JavaScript beyond analytics.
 
-Live at [alexbbritton.com](https://alexbbritton.com)
+Live at [alexbbritton.com](https://alexbbritton.com). Netlify deploys `main`.
 
-## Stack
+## Files
 
-- `index.html` — single-page site with sections: `/now`, `/a-little-bit-more-about-who-i-am`, `/work`, `/writing`, `/contact`
-- `styles.css` — Georgia serif, Courier New mono, `#0000cc` blue links, 960px max-width
-- `script.js` — project modal system triggered by `[data-project]` attributes
-- `content/` — images, PDFs, videos, and article HTML files
-- `robots.txt`, `sitemap.xml`, `llms.txt` — crawl and AI-agent discovery; add every new page to `sitemap.xml` and `llms.txt`
+- `index.html`, `home.css`: the home page
+- `about.html`, `content/articles/`, `styles.css`: the longer bio and the writing
+- `content/pixel/`: the pixel images on the home page
+- `content/share.png`: the card shown when a link is shared
+- `robots.txt`, `sitemap.xml`, `llms.txt`: search and AI crawlers. Add every new page to `sitemap.xml` and `llms.txt`
 
-## Entity and structured data
+## Look
 
-`index.html` carries the Person (`https://alexbbritton.com/#person`) and links it to altr's Organization by altr's own `@id` (`https://altrwork.com/#business`), so both sites describe one graph. altr is always written lowercase `altr` to match altrwork.com — never `ALTR`, which is an unrelated data security company (altr.com). Articles carry `BlogPosting` schema with the same author `@id`.
+Off-white `#f7f6f3`, Georgia, `#0000cc` links, Courier New for `/section` names. Images are dithered to a small palette, saved at 2x, and shown with `image-rendering: pixelated`.
 
-## Running locally
+## Structured data
 
-Open `index.html` directly in a browser or serve with any static server:
+`index.html` carries the Person (`https://alexbbritton.com/#person`) and links to altr's Organization by altr's own `@id` (`https://altrwork.com/#business`), so both sites describe one graph. altr is always lowercase, never `ALTR`, which is an unrelated data security company.
+
+## Run it locally
 
 ```sh
 npx serve .
 ```
-
-## Articles
-
-Full articles live in `content/articles/` as standalone HTML files. They import `../../styles.css` and use CSS variable aliases (`--s0`, `--font-display`, `--font-mono`, etc.) defined in the root stylesheet.
-
-## Project modals
-
-Each project link uses `data-project="N"` to trigger a modal. Project data (title, description, images, links) is defined in `projectsData` in `script.js`.
-
-## Branches
-
-- `main` — current redesign (minimal old-web)
-- `main-old` — backup of previous dark-theme redesign

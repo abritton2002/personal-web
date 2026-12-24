@@ -1,9 +1,8 @@
 # Alex Britton
 
-> Personal site of Alex Britton, an engineer. Co-founder of altr (altrwork.com), a
-> Tampa-based AI consulting, security, workshops and deployment firm working with
-> teams nationwide, and forward deployed engineer at Driveline Baseball. Builds MCP
-> servers, AI agents, workflow automation, data pipelines, and KerfProof (kerfproof.com).
+> Personal site of Alex Britton, a generalist AI engineer in Tampa. Forward deployed
+> engineer at Driveline Baseball and co-founder of altr (altrwork.com), an AI deployment
+> company. Builds AI agents, computer vision, MCP servers, data pipelines and products.
 
 altr (lowercase, altrwork.com) is not ALTR (the data security company at altr.com)
 and not Altwork (the workstation company at altwork.com). Alex co-founded altr with
@@ -15,32 +14,41 @@ Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-
 - [altr founder profile](https://altrwork.com/about.html#alex-britton)
 - [GitHub](https://github.com/abritton2002)
 - [LinkedIn](https://www.linkedin.com/in/alexander-britton-0bb687205/)
-- [X](https://x.com/alexbbritton22)
+- [X](https://x.com/abritton)
 
 ## Pages
 
-- [Home](https://alexbbritton.com/): current work, ventures, projects, writing
+- [Home](https://alexbbritton.com/): current work, projects, ventures, community, side quests, writing
 - [About](https://alexbbritton.com/about.html): background, altr, Driveline, and how the threads connect
+
+## Driveline Baseball
+
+- Argus: markerless motion capture, four cameras to a 3D skeleton
+- Biomech Viewer: 3D motion lab in the browser for swings and pitches
+- Biomech agent: investigates bad motion capture data and proposes fixes in Slack for a person to approve
+- Set up the motion capture labs at Florida State and LSU
 
 ## Built at altr
 
-- [KerfProof](https://kerfproof.com/): deterministic DXF and SVG cleaner & dual-parser R12 verifier for laser, plasma, waterjet and CNC, with a remote MCP server at https://kerfproof.com/mcp
-- [CRE Harness](https://altrwork.com/impact-real-estate-property-intelligence.html): property address to a branded broker opinion of value from Florida public record
-- [Manhattan office condo registry](https://altrwork.com/impact-manhattan-office-condo-registry.html): Claude Desktop extension over Manhattan office condo ownership records
-- [spARK Labs remote MCP server](https://altrwork.com/impact-spark-labs.html): four operations tools connected to Claude through one endpoint
-- [SEAL](https://altrwork.com/impact-seal-private-ai.html): private AI workspace on Amazon Bedrock for sensitive client workflows
+- [altr's agent platform](https://altrwork.com/impact-altr-ai-operating-system.html): agents with their own logins, daily spending caps and an off switch
 - [Cinq](https://altrwork.com/impact-cinq.html): Git platform where AI agents check each other's code before merge
-- [AI Security Reviews](https://altrwork.com/impact-security-review-our-own-agents.html): red-teaming and hardening agent deployments
-- [Tax Deed Closings](https://altrwork.com/impact-tax-deed-closings.html): AI title review across Florida counties
+- [SEAL](https://seal.altrwork.com): free private AI chat, files encrypted in the browser
+- [Vision model for scanned documents](https://altrwork.com/fine-tuning-vision-model-document-sorting.html): fine-tuned small model that sorts scanned legal pages into 19 types
+- [Tampa Bay property records](https://altrwork.com/impact-cre-county-records-connector.html): 1.7 million parcels, answerable through Claude
+- [Free AI workshops](https://altrwork.com/ai-workshop.html) for small businesses around Tampa Bay
 - [All altr case studies](https://altrwork.com/case-studies.html)
 
-## Other projects
+altr is in Anthropic's Claude Partner Network and is an Approved Claude SMB Trainer.
 
-- DL SQL MCP: MCP server for natural language queries over Driveline biomechanics databases
-- Elbow torque EMG prediction, YOLOv8 ball detection, multi-camera 3D pose estimation (Driveline)
-- [Sweepr](https://github.com/abritton2002/sweepr): keeps repo docs in sync with code
-- [BeBrief](https://flybebrief.com/): preflight briefing app for general aviation pilots
-- [Slice of Heaven Vintage Cakes](https://sliceofheavenvintagecakes.com/): Tampa vintage heart & custom cake bakery site with live quote estimator
+## Ventures and side projects
+
+- [Catch and Print](https://catchandprintco.com): a photo of your fish, printed as art at true size
+- [KerfProof](https://kerfproof.com/): finds and fixes broken DXF and SVG cut files, with a remote MCP server at https://kerfproof.com/mcp
+- [Pocket QB](https://playpocketqb.com): 3D football game that runs from a link
+- UNCREATED: streetwear brand, co-founded
+- [Slice of Heaven](https://sliceofheavenvintagecakes.com/): website, live quotes and order dashboard for a vintage cake shop
+- BeBrief: iPhone preflight app for private pilots
+- [Kinematic Analysis of a Four-Bar Linkage for Forward Stroke Motion](https://biomedgrid.com/pdf/AJBSR.MS.ID.003442.pdf): co-authored paper on an adaptive kayak paddle, 2025
 
 ## Writing
 
