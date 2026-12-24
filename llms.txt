@@ -6,7 +6,9 @@
 
 altr (lowercase, altrwork.com) is not ALTR (the data security company at altr.com)
 and not Altwork (the workstation company at altwork.com). Alex co-founded altr with
-Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-Riddle.
+Jarred Robidoux in 2026 and leads its engineering. Alex studied mechanical engineering at
+Embry-Riddle Aeronautical University (B.S. 2024, summa cum laude) and played four years of
+outfield there. At Driveline since 2024, forward deployed engineer in R&D since August 2025.
 
 ## Profiles (same person)
 
@@ -15,6 +17,7 @@ Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-
 - [GitHub](https://github.com/abritton2002)
 - [LinkedIn](https://www.linkedin.com/in/alexander-britton-0bb687205/)
 - [X](https://x.com/abritton)
+- [Resume (PDF)](https://alexbbritton.com/content/alexbrittonresume.pdf)
 
 ## Pages
 
@@ -26,6 +29,7 @@ Jarred Robidoux and leads its engineering. Mechanical engineering degree, Embry-
 - Argus: markerless motion capture, four cameras to a 3D skeleton
 - Biomech Viewer: 3D motion lab in the browser for swings and pitches
 - Biomech agent: investigates bad motion capture data and proposes fixes in Slack for a person to approve
+- Biomechanics MCP server: staff ask the biomechanics databases questions in plain English through Claude
 - Set up the motion capture labs at Florida State and LSU
 
 ## Built at altr
@@ -52,10 +56,10 @@ altr is in Anthropic's Claude Partner Network and is an Approved Claude SMB Trai
 
 ## Writing
 
-- [Good Agent Architecture Is Where the Work Actually Is](https://alexbbritton.com/content/articles/agent-architecture.html)
-- [MCP vs AI Agents and Function Calling](https://alexbbritton.com/content/articles/mcp-vs-agents-function-calling.html)
-- [How LLMs Use Retrieval to Turn Prompts Into Grounded Answers](https://alexbbritton.com/content/articles/how-llms-use-retrieval.html)
-- [What Are Skills in Agentic Coding?](https://alexbbritton.com/content/articles/skills-in-agentic-coding.html)
+- [Good Agent Architecture Is Where the Work Actually Is](https://alexbbritton.com/content/articles/agent-architecture.html): how the coding agent scaffold behind clivic works, and why it matters more than the model (May 2026)
+- [MCP vs AI Agents and Function Calling](https://alexbbritton.com/content/articles/mcp-vs-agents-function-calling.html): where each one fits and when to use which (April 2025)
+- [How LLMs Use Retrieval to Turn Prompts Into Grounded Answers](https://alexbbritton.com/content/articles/how-llms-use-retrieval.html): retrieval-augmented generation (RAG) step by step (May 2025)
+- [What Are Skills in Agentic Coding?](https://alexbbritton.com/content/articles/skills-in-agentic-coding.html): reusable instruction packages for Claude Code and OpenAI Codex (2026)
 - Faith & Life essays: [What Control Actually Means](https://alexbbritton.com/content/articles/what-control-actually-means.html), [Living With Integrity](https://alexbbritton.com/content/articles/living-with-integrity.html), [Open Hands](https://alexbbritton.com/content/articles/open-hands.html)
 
 ## Contact

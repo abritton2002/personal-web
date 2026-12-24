@@ -136,3 +136,6 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 20; padding: .45rem .75rem; background: #f7f6f3; border: 1px solid; }

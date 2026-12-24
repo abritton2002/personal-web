@@ -1,0 +1,12 @@
+/content/pixel/*
+  Cache-Control: public, max-age=604800
+
+/content/*.jpg
+  Cache-Control: public, max-age=604800
+
+/README.md
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

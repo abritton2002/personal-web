@@ -24,67 +24,115 @@
         document.head.appendChild(s);
       });
     </script>
-    <meta name="description" content="A breakdown of how I designed the agent scaffold behind clivic, and why the scaffolding matters more than the model choice.">
+    <meta name="description" content="How I designed the coding agent scaffold behind clivic on Qwen3-Coder-30B, and why tool contracts, verification and evals matter more than the model choice.">
     <meta name="author" content="Alex Britton">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://alexbbritton.com/content/articles/agent-architecture.html">
     <link rel="alternate" type="text/plain" href="https://alexbbritton.com/llms.txt" title="llms.txt">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Alex Britton">
     <meta property="og:url" content="https://alexbbritton.com/content/articles/agent-architecture.html">
     <meta property="og:title" content="Good Agent Architecture Is Where the Work Actually Is | Alex Britton">
-    <meta property="og:description" content="A breakdown of how I designed the agent scaffold behind clivic, and why the scaffolding matters more than the model choice.">
-    <meta property="og:image" content="https://alexbbritton.com/content/ab-logo.png">
+    <meta property="og:description" content="How I designed the coding agent scaffold behind clivic on Qwen3-Coder-30B, and why tool contracts, verification and evals matter more than the model choice.">
+    <meta property="og:image" content="https://alexbbritton.com/content/share.png">
     <meta property="article:author" content="https://alexbbritton.com/">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Good Agent Architecture Is Where the Work Actually Is | Alex Britton">
+    <meta name="twitter:description" content="How I designed the coding agent scaffold behind clivic on Qwen3-Coder-30B, and why tool contracts, verification and evals matter more than the model choice.">
+    <meta name="twitter:image" content="https://alexbbritton.com/content/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Alex Britton over a pixel print of the Tampa skyline">
     <meta name="twitter:creator" content="@abritton">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Good Agent Architecture Is Where the Work Actually Is",
-  "description": "A breakdown of how I designed the agent scaffold behind clivic, and why the scaffolding matters more than the model choice.",
-  "url": "https://alexbbritton.com/content/articles/agent-architecture.html",
-  "mainEntityOfPage": "https://alexbbritton.com/content/articles/agent-architecture.html",
-  "image": "https://alexbbritton.com/content/ab-logo.png",
-  "articleSection": "The Learning SpAIce",
-  "author": {
-    "@type": "Person",
-    "@id": "https://alexbbritton.com/#person",
-    "name": "Alex Britton",
-    "url": "https://alexbbritton.com/",
-    "worksFor": {
-      "@id": "https://altrwork.com/#business",
-      "name": "altr",
-      "url": "https://altrwork.com/"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Good Agent Architecture Is Where the Work Actually Is",
+      "description": "How I designed the coding agent scaffold behind clivic on Qwen3-Coder-30B, and why tool contracts, verification and evals matter more than the model choice.",
+      "url": "https://alexbbritton.com/content/articles/agent-architecture.html",
+      "mainEntityOfPage": "https://alexbbritton.com/content/articles/agent-architecture.html",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://alexbbritton.com/content/share.png",
+        "width": 1200,
+        "height": 630
+      },
+      "articleSection": "The Learning SpAIce",
+      "author": {
+        "@type": "Person",
+        "@id": "https://alexbbritton.com/#person",
+        "name": "Alex Britton",
+        "url": "https://alexbbritton.com/about.html",
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "@id": "https://altrwork.com/#business",
+            "name": "altr",
+            "url": "https://altrwork.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Driveline Baseball",
+            "url": "https://www.drivelinebaseball.com/"
+          }
+        ]
+      },
+      "publisher": {
+        "@id": "https://alexbbritton.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://alexbbritton.com/#website"
+      },
+      "datePublished": "2026-05-28",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Alex Britton",
+          "item": "https://alexbbritton.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Writing",
+          "item": "https://alexbbritton.com/#writing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Good Agent Architecture Is Where the Work Actually Is"
+        }
+      ]
     }
-  },
-  "publisher": {
-    "@id": "https://alexbbritton.com/#person"
-  },
-  "isPartOf": {
-    "@id": "https://alexbbritton.com/#website"
-  },
-  "datePublished": "2026-05"
+  ]
 }
     </script>
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../../styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <nav aria-label="Site">
-            <a class="home" href="../../index.html">Alex Britton</a>
-            <a href="../../index.html#projects">/projects</a>
-            <a href="../../index.html#writing">/writing</a>
-            <a href="../../about.html">/about</a>
+            <a class="home" href="/">Alex Britton</a>
+            <a href="/#projects">/projects</a>
+            <a href="/#writing">/writing</a>
+            <a href="/about.html">/about</a>
         </nav>
     </header>
 
-    <main class="article-shell">
+    <main id="main" class="article-shell">
         <p class="article-kicker">The Learning SpAIce</p>
         <h1 class="article-title">Good Agent Architecture Is Where the Work Actually Is</h1>
         <p class="article-dek">A breakdown of how I designed the scaffold behind clivic, and why that layer matters more than which model you pick.</p>
-        <p class="article-meta">Alex Britton | May 2026</p>
+        <p class="article-meta"><a href="/about.html" rel="author">Alex Britton</a> | <time datetime="2026-05">May 2026</time></p>
 
         <article class="article-body">
 
@@ -120,6 +168,12 @@
 
             <p>The model is one variable. The scaffolding around it is where the actual engineering happens.</p>
 
+            <h2>Read next</h2>
+            <ul>
+                <li><a href="skills-in-agentic-coding.html">What Are Skills in Agentic Coding?</a></li>
+                <li><a href="mcp-vs-agents-function-calling.html">MCP vs AI Agents and Function Calling</a></li>
+                <li><a href="how-llms-use-retrieval.html">How LLMs Use Retrieval to Turn Prompts Into Grounded Answers</a></li>
+            </ul>
         </article>
     </main>
 </body>

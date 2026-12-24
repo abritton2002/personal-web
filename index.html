@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alex Britton | Forward Deployed Engineer, Co-founder of altr</title>
+    <title>Alex Britton | Forward Deployed AI Engineer, Driveline &amp; altr</title>
 
     <!-- Google tag (gtag.js), loaded after page load so it doesn't delay first paint -->
     <script>
@@ -35,7 +35,7 @@
     <meta property="profile:first_name" content="Alex">
     <meta property="profile:last_name" content="Britton">
     <meta property="og:url" content="https://alexbbritton.com/">
-    <meta property="og:title" content="Alex Britton | Forward Deployed Engineer, Co-founder of altr">
+    <meta property="og:title" content="Alex Britton | Forward Deployed AI Engineer, Driveline &amp; altr">
     <meta property="og:description" content="Generalist AI engineer, forward deployed. I sit with the people doing the work, find what’s slowing them down, and build whatever fixes it.">
     <meta property="og:image:alt" content="Alex Britton over a pixel print of the Tampa skyline">
     <meta property="og:image:width" content="1200">
@@ -45,13 +45,14 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@abritton">
-    <meta name="twitter:title" content="Alex Britton | Forward Deployed Engineer, Co-founder of altr">
+    <meta name="twitter:title" content="Alex Britton | Forward Deployed AI Engineer, Driveline &amp; altr">
     <meta name="twitter:description" content="Generalist AI engineer, forward deployed. I sit with the people doing the work, find what’s slowing them down, and build whatever fixes it.">
     <meta name="twitter:creator" content="@abritton">
     <meta name="twitter:image" content="https://alexbbritton.com/content/share.png">
     <meta name="twitter:image:alt" content="Alex Britton over a pixel print of the Tampa skyline">
 
     <!-- Canonical URL -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <link rel="canonical" href="https://alexbbritton.com/">
     <link rel="me" href="https://github.com/abritton2002">
     <link rel="me" href="https://www.linkedin.com/in/alexander-britton-0bb687205/">
@@ -59,134 +60,247 @@
     <link rel="alternate" type="text/plain" href="https://alexbbritton.com/llms.txt" title="llms.txt">
     <link rel="sitemap" type="application/xml" href="https://alexbbritton.com/sitemap.xml">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preload" as="image" href="content/pixel/skyline.png">
+    <link rel="preload" as="image" href="content/pixel/skyline.png" fetchpriority="high">
     <link rel="stylesheet" href="home.css">
     <!-- Structured data: Alex Britton, altr, and how they connect -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://alexbbritton.com/#person",
+      "name": "Alex Britton",
+      "alternateName": "Alexander Britton",
+      "url": "https://alexbbritton.com/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://alexbbritton.com/content/alex-britton.jpg",
+        "width": 800,
+        "height": 800,
+        "caption": "Alex Britton"
+      },
+      "email": "mailto:abritton2002@gmail.com",
+      "jobTitle": [
+        "Forward Deployed Engineer",
+        "Co-founder"
+      ],
+      "description": "Generalist AI engineer. Co-founder of altr (altrwork.com), an AI deployment company in Tampa, and forward deployed engineer at Driveline Baseball. Builds AI agents, computer vision, MCP servers, data pipelines and products.",
+      "worksFor": [
         {
-          "@type": "Person",
-          "@id": "https://alexbbritton.com/#person",
-          "name": "Alex Britton",
-          "alternateName": "Alexander Britton",
-          "url": "https://alexbbritton.com/",
-          "image": "https://alexbbritton.com/content/alex-britton.jpg",
-          "email": "mailto:abritton2002@gmail.com",
-          "jobTitle": [
-            "Co-founder",
-            "Forward Deployed Engineer"
-          ],
-          "description": "Generalist AI engineer. Co-founder of altr (altrwork.com), an AI deployment company in Tampa, and forward deployed engineer at Driveline Baseball. Builds AI agents, computer vision, MCP servers, data pipelines and products.",
-          "worksFor": [
-            {
-              "@id": "https://altrwork.com/#business"
-            },
-            {
-              "@type": "Organization",
-              "name": "Driveline Baseball",
-              "url": "https://www.drivelinebaseball.com/"
-            }
-          ],
-          "hasOccupation": [
-            {
-              "@type": "Occupation",
-              "name": "Co-founder and engineer, altr",
-              "occupationLocation": {
-                "@type": "City",
-                "name": "Tampa, Florida"
-              },
-              "skills": "MCP servers, AI agents, Claude, workflow automation, data engineering, Cloudflare Workers"
-            },
-            {
-              "@type": "Occupation",
-              "name": "Forward Deployed Engineer, Driveline Baseball",
-              "skills": "biomechanics data pipelines, computer vision, machine learning, internal tools"
-            }
-          ],
-          "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "Embry-Riddle Aeronautical University",
-            "url": "https://erau.edu/"
-          },
-          "knowsAbout": [
-            "Model Context Protocol (MCP)",
-            "MCP servers",
-            "AI agents",
-            "Claude",
-            "Claude Code",
-            "agentic coding",
-            "workflow automation",
-            "retrieval-augmented generation (RAG)",
-            "data engineering",
-            "Cloudflare Workers",
-            "AI for commercial real estate",
-            "broker opinion of value (BOV)",
-            "Florida property appraiser data",
-            "computer vision",
-            "machine learning",
-            "sports biomechanics",
-            "DXF R12 CAD verification"
-          ],
-          "sameAs": [
-            "https://altrwork.com/about.html#alex-britton",
-            "https://www.linkedin.com/in/alexander-britton-0bb687205/",
-            "https://github.com/abritton2002",
-            "https://x.com/abritton"
-          ]
+          "@id": "https://altrwork.com/#business"
         },
         {
           "@type": "Organization",
-          "@id": "https://altrwork.com/#business",
-          "name": "altr",
-          "legalName": "Uncreated LLC",
-          "url": "https://altrwork.com/",
-          "logo": "https://altrwork.com/assets/logo/altr-key-cream-512.png",
-          "description": "AI deployment company based in Tampa, Florida, working with teams nationwide. In Anthropic's Claude Partner Network and an Approved Claude SMB Trainer.",
-          "disambiguatingDescription": "altr (altrwork.com) is an AI deployment company based in Tampa, Florida. It is not ALTR (the data security company at altr.com) and not Altwork (the workstation company at altwork.com).",
-          "founder": [
-            {
-              "@id": "https://alexbbritton.com/#person"
-            },
-            {
-              "@type": "Person",
-              "@id": "https://altrwork.com/about.html#jarred-robidoux",
-              "name": "Jarred Robidoux"
-            }
-          ],
-          "sameAs": [
-            "https://www.linkedin.com/company/altrwork/",
-            "https://github.com/altrwork"
-          ]
+          "name": "Driveline Baseball",
+          "url": "https://www.drivelinebaseball.com/"
+        }
+      ],
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Co-founder and engineer, altr",
+          "occupationLocation": {
+            "@type": "City",
+            "name": "Tampa, Florida"
+          },
+          "skills": "MCP servers, AI agents, Claude, workflow automation, data engineering, Cloudflare Workers"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://alexbbritton.com/#website",
-          "url": "https://alexbbritton.com/",
-          "name": "Alex Britton",
-          "publisher": {
-            "@id": "https://alexbbritton.com/#person"
+          "@type": "Occupation",
+          "name": "Forward Deployed Engineer, Driveline Baseball",
+          "skills": "biomechanics data pipelines, computer vision, machine learning, internal tools"
+        }
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Embry-Riddle Aeronautical University",
+        "url": "https://erau.edu/"
+      },
+      "knowsAbout": [
+        "Forward deployed engineering",
+        "AI agents",
+        "Computer vision",
+        "Markerless motion capture",
+        "Sports biomechanics",
+        "Model Context Protocol (MCP)",
+        "Claude",
+        "Claude Code",
+        "Agentic coding",
+        "Retrieval-augmented generation (RAG)",
+        "Fine-tuning vision models",
+        "Data engineering",
+        "AI for commercial real estate"
+      ],
+      "sameAs": [
+        "https://altrwork.com/about.html#alex-britton",
+        "https://www.linkedin.com/in/alexander-britton-0bb687205/",
+        "https://github.com/abritton2002",
+        "https://x.com/abritton"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://alexbbritton.com/about.html#page"
+      },
+      "homeLocation": {
+        "@type": "City",
+        "name": "Tampa",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Florida"
+        }
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://altrwork.com/#business",
+      "name": "altr",
+      "legalName": "Uncreated LLC",
+      "url": "https://altrwork.com/",
+      "logo": "https://altrwork.com/assets/logo/altr-key-cream-512.png",
+      "description": "AI deployment company based in Tampa, Florida, working with teams nationwide. In Anthropic's Claude Partner Network and an Approved Claude SMB Trainer.",
+      "disambiguatingDescription": "altr (altrwork.com) is an AI deployment company based in Tampa, Florida. It is not ALTR (the data security company at altr.com) and not Altwork (the workstation company at altwork.com).",
+      "founder": [
+        {
+          "@id": "https://alexbbritton.com/#person"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://altrwork.com/about.html#jarred-robidoux",
+          "name": "Jarred Robidoux"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/altrwork/",
+        "https://github.com/altrwork"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://alexbbritton.com/#website",
+      "url": "https://alexbbritton.com/",
+      "name": "Alex Britton",
+      "publisher": {
+        "@id": "https://alexbbritton.com/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://alexbbritton.com/#profilepage",
+      "url": "https://alexbbritton.com/",
+      "name": "Alex Britton | Forward Deployed AI Engineer, Driveline & altr",
+      "isPartOf": {
+        "@id": "https://alexbbritton.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://alexbbritton.com/#person"
+      },
+      "dateModified": "2026-12-24T00:00:00-05:00",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://alexbbritton.com/content/share.png"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alexbbritton.com/#projects-list",
+      "name": "Projects by Alex Britton",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Argus",
+            "description": "Markerless motion capture: four cameras film the athlete and a 3D skeleton comes out.",
+            "creator": {
+              "@id": "https://alexbbritton.com/#person"
+            }
           }
         },
         {
-          "@type": "ProfilePage",
-          "@id": "https://alexbbritton.com/#profilepage",
-          "url": "https://alexbbritton.com/",
-          "name": "Alex Britton | Forward Deployed Engineer, Co-founder of altr",
-          "isPartOf": {
-            "@id": "https://alexbbritton.com/#website"
-          },
-          "mainEntity": {
-            "@id": "https://alexbbritton.com/#person"
-          },
-          "dateModified": "2026-12-24"
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Biomech Viewer",
+            "description": "A 3D motion lab in the browser for replaying and comparing swings and pitches.",
+            "creator": {
+              "@id": "https://alexbbritton.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Pocket QB",
+            "description": "A 3D football game that runs from a link.",
+            "creator": {
+              "@id": "https://alexbbritton.com/#person"
+            },
+            "url": "https://playpocketqb.com"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "SEAL",
+            "description": "A free private AI chat. Files are encrypted in the browser before they are stored.",
+            "creator": {
+              "@id": "https://altrwork.com/#business"
+            },
+            "url": "https://seal.altrwork.com"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Biomech agent",
+            "description": "An AI agent that investigates bad motion capture data and proposes the fix in Slack for a person to approve.",
+            "creator": {
+              "@id": "https://alexbbritton.com/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Cinq",
+            "description": "A Git platform where AI agents check each other’s code before anything merges.",
+            "creator": {
+              "@id": "https://altrwork.com/#business"
+            },
+            "url": "https://altrwork.com/impact-cinq.html"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "KerfProof",
+            "description": "Finds and fixes broken cut files before a laser or plasma table ruins the metal.",
+            "creator": {
+              "@id": "https://altrwork.com/#business"
+            },
+            "url": "https://kerfproof.com/"
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 <header class="hero">
     <div class="scene" role="img" aria-label="Pixel print of Bayshore Boulevard and the Tampa skyline"></div>
     <div class="wrap">
@@ -209,7 +323,7 @@
         <a href="#who-i-am">/who-i-am</a></div>
 </nav>
 
-<main class="wrap">
+<main id="main" class="wrap">
     <section id="in-the-field">
         <header class="sh"><h2>/in-the-field</h2><p>Where I work now</p></header>
         <div class="split">
@@ -231,10 +345,10 @@
                 <h3>Biomech Viewer</h3>
                 <p>A 3D motion lab in the browser. Replay a swing or a pitch, or line up two athletes on one timeline.<span class="tag">3D, product design</span></p></div></article>
         <ul class="grid">
-            <li><a class="shot" href="https://playpocketqb.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/pocket-qb.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://playpocketqb.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/pocket-qb.png" width="440" height="264" alt="Pixel view of a Pocket QB play lined up on a purple football field"></a>
                 <h3><a href="https://playpocketqb.com">Pocket QB</a></h3>
                 <p>A 3D football game that runs from a link. Players started 11,223 drives on launch day.<span class="tag">game, design</span></p></li>
-            <li><a class="shot" href="https://seal.altrwork.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/seal.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://seal.altrwork.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/seal.png" width="440" height="264" alt="SEAL logo with the line: Encrypted in this browser. Only you hold the key."></a>
                 <h3><a href="https://seal.altrwork.com">SEAL</a></h3>
                 <p>A free private AI chat. Files are encrypted in your browser before they’re stored.<span class="tag">security, product</span></p></li>
         </ul>
@@ -259,13 +373,13 @@
     <section id="ventures">
         <header class="sh"><h2>/ventures</h2></header>
         <ul class="grid">
-            <li><a class="shot" href="https://altrwork.com/" tabindex="-1" aria-hidden="true"><img src="content/pixel/altr.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://altrwork.com/" tabindex="-1" aria-hidden="true"><img src="content/pixel/altr.png" width="440" height="264" alt="The altr logo, a cream keyboard key"></a>
                 <h3><a href="https://altrwork.com/">altr</a></h3>
                 <p>An AI deployment company in Tampa. We’re in Anthropic’s Claude Partner Network.</p></li>
-            <li><a class="shot" href="https://catchandprintco.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/catch-and-print.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://catchandprintco.com" tabindex="-1" aria-hidden="true"><img src="content/pixel/catch-and-print.png" width="440" height="264" alt="A redfish print made by Catch and Print"></a>
                 <h3><a href="https://catchandprintco.com">Catch and Print</a></h3>
                 <p>Send in a photo of your fish and it comes back as art, printed at true size.</p></li>
-            <li><a class="shot" href="https://kerfproof.com/" tabindex="-1" aria-hidden="true"><img src="content/pixel/kerfproof.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://kerfproof.com/" tabindex="-1" aria-hidden="true"><img src="content/pixel/kerfproof.png" width="440" height="264" alt="An L-shaped metal bracket cut file in KerfProof"></a>
                 <h3><a href="https://kerfproof.com/">KerfProof</a></h3>
                 <p>Finds and fixes broken cut files before a laser or plasma table ruins the metal.</p></li>
             <li><div class="shot"><img src="content/pixel/uncreated.png" width="440" height="264" alt="White UNCREATED wordmark arched on navy"></div>
@@ -279,7 +393,7 @@
             <li><div class="shot"><img src="content/pixel/claude-trainer-nyc.png" width="440" height="264" alt="Two people beside a sign reading Claude SMB Trainer Workshop, New York City"></div>
                 <h3>Approved Claude trainer</h3>
                 <p>altr is an Approved Claude SMB Trainer. This is the trainer workshop in New York.</p></li>
-            <li><a class="shot" href="https://altrwork.com/ai-workshop.html" tabindex="-1" aria-hidden="true"><img src="content/pixel/ai-workshop.png" width="440" height="264" alt=""></a>
+            <li><a class="shot" href="https://altrwork.com/ai-workshop.html" tabindex="-1" aria-hidden="true"><img src="content/pixel/ai-workshop.png" width="440" height="264" alt="An altr AI workshop, with people at laptops facing two screens"></a>
                 <h3><a href="https://altrwork.com/ai-workshop.html">Free AI workshops</a></h3>
                 <p>We run them for small businesses around Tampa Bay. Bring a laptop and one task you’re sick of repeating.</p></li>
         </ul>

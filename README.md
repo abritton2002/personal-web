@@ -9,6 +9,8 @@ Live at [alexbbritton.com](https://alexbbritton.com). Netlify deploys `main`.
 - `index.html`, `home.css`: the home page
 - `about.html`, `content/articles/`, `styles.css`: the longer bio and the writing
 - `content/pixel/`: the pixel images on the home page
+- `404.html`, `_headers`: the not-found page and Netlify caching rules
+- `1a80d9216e3a972161b4a229a9289669.txt`: public IndexNow key, used to tell Bing when pages change
 - `content/share.png`: the card shown when a link is shared
 - `robots.txt`, `sitemap.xml`, `llms.txt`: search and AI crawlers. Add every new page to `sitemap.xml` and `llms.txt`
 
