@@ -94,8 +94,8 @@ h2 { font: bold 1.35rem/1.2 var(--mono); letter-spacing: -.02em; }
 
 .titles li { padding: .3rem 0; font-size: 1.12rem; }
 
-.who { display: grid; grid-template-columns: 270px 1fr; gap: 1.5rem; align-items: start; font-size: 1.2rem; line-height: 1.6; }
-.who img { display: block; width: 270px; height: 270px; }
+.who { display: grid; grid-template-columns: 150px 1fr; gap: 1.5rem; align-items: start; font-size: 1.2rem; line-height: 1.6; }
+.who img { display: block; width: 150px; height: 150px; }
 .who p + p { margin-top: .8rem; }
 
 footer {
@@ -125,6 +125,7 @@ footer {
     .sh p { margin-top: .25rem; font-size: 1rem; text-align: left; }
     .cap, .rows li { grid-template-columns: 1fr; gap: .25rem; }
     .who { grid-template-columns: 1fr; gap: 1rem; }
+    .who img { width: 120px; height: 120px; }
     .big h3 { font-size: 1.6rem; }
 }
 
