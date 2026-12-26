@@ -70,7 +70,6 @@ h2 { font: bold 1.35rem/1.2 var(--mono); letter-spacing: -.02em; }
 
 /* Photo beside text */
 .split { display: grid; grid-template-columns: 540px 1fr; gap: 1.75rem; align-items: start; }
-.split figcaption { margin-top: .5rem; color: var(--muted); font-size: .95rem; }
 .split h3 { font-size: 1.45rem; line-height: 1.2; }
 .split h3 + p { margin-top: .3rem; }
 .split p + h3 { margin-top: 1.5rem; }
